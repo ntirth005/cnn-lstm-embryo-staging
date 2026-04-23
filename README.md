@@ -74,9 +74,9 @@ Softmax (14 classes)
 | GPUs | 2 × NVIDIA T4 |
 | Precision | Mixed precision (float16) |
 | Batch Size | 128 (64 per GPU) |
-| Learning Rate | 3e-4 |
+| Learning Rate | 1e-4 |
 | Optimizer | Adam (clipnorm=1.0) |
-| Epochs | 40 |
+| Epochs | 20 |
 
 ---
 ## 🔗 Kaggle Notebook
